@@ -1,0 +1,36 @@
+CIS 2347 Exam 2 review scope
+
+Primary chapters
+- Chapter 6: network design, access/distribution/core, BAN/WAN, design phases, subnetting
+- Chapter 7: LAN components, hub vs switch vs router vs AP, wired vs wireless, logical vs physical topology
+- Chapter 8: backbone layers, Layer 2 vs Layer 3 switch, VLANs, 802.1Q
+- Chapter 9: ring, star, and mesh WAN tradeoffs
+- Chapter 11: CIA triad, risk assessment, packet vs application firewall, symmetric vs asymmetric encryption
+
+Foundations repair priorities
+- OSI vs Internet model
+- MTA vs MUA
+- TCP vs UDP
+- network layer vs transport layer
+- binary to decimal conversion
+- decimal to binary conversion
+- subnetting basics and host-count formula
+- device identification and role clarity
+
+Exam 1 weak-spot focus
+- explain answers clearly
+- list correct devices precisely
+- stop mixing up MTA and MUA
+- show binary and subnetting work
+- use 2^(host bits) - 2 correctly
+
+Study app emphasis
+- study pages
+- repair modules
+- flashcards
+- exam-style quizzes
+- subnetting drills
+- comparison panels
+- explanation lab
+- notes
+- two actual mini-games

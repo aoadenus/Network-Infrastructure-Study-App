@@ -1,0 +1,585 @@
+
+NotebookLM Logo
+Information Systems Infrastructure and Networking Course Portfolio
+Sources
+CIS2347 Information Systems Infrastructure and Networking Course Materials
+Source guide
+This source document serves as a comprehensive course repository for an information systems and networking class, detailing both administrative student progress and specific technical concepts. The text outlines a rigorous exam review covering critical infrastructure themes such as network architectures, local and wide area networks (LAN/WAN), and cybersecurity principles like the CIA triad and encryption. Through practical in-class activities, the material illustrates the functional use of application layer protocols and their associated port numbers, while also demonstrating error detection techniques like parity checking. Ultimately, these materials provide a structured overview of how standardized communication rules and security measures ensure the reliable exchange of data across modern infrastructures.
+
+
+
+
+
+
+
+
+
+
+
+Skip To Content
+Dashboard
+Adetutu Oluremi Adenusi
+Account
+Dashboard
+Courses
+Groups
+Calendar
+Inbox
+History
+Studio
+My Materials
+My Materials
+Help
+CIS2347 17105 - Information Systems Infrastructure and NetworkingAnnouncementsExam 2 Review Topics
+H 2026 Spring 1
+Home
+IgniteAI Search
+Announcements
+Assignments
+Discussions
+Grades5
+People
+Pages
+Files
+Syllabus
+Quizzes
+Modules
+Collaborations
+Course Reserves
+Top Hat
+AI Basics for Students Course
+My Materials
+Filter by
+All
+Search entries or author...
+Search entries or author...
+Sort by
+Oldest First
+AA
+Aarshita Deepak Acharya
+AuthorTA
+Posted Apr 16 1:37pm
+Discussion Topic: Exam 2 Review TopicsExam 2 Review Topics
+Hi everyone,
+As discussed during the lecture, I am listing the exam review topics below. I have also published exam review slides in Module 2. Please note that these topics are for your reference, and the list is NOT exhaustive. Review all the slides, class materials, ICs, Quizzes, and HoAs thoroughly.
+Here is the chapter wise topics to be focused more:
+Chapter 6 Network Design:
+Network Architecture Components
+BAN, WAN
+Phases of design process
+IP address subnetting
+Chapter 7 LAN:
+Components of LAN
+Hubs Vs Switches vs Routers vs Access Points
+Wired vs Wireless
+Types of Wired Ethernet (Logical and Physical)
+Topologies - Bus, Star, Mesh
+Wireless frequency ranges
+Improving Performance
+Chapter 8 BN:
+Layer 2 and Layer 3 switches
+Layers of backbone networks
+Network Architecture
+Virtual LANs
+Chapter 9 WAN:
+Common Services
+Architectures - Ring, Star, Mesh
+Advantages vs Disadvantages of each architecture
+Chapter 11: Network Security:
+CIA triad
+Risk Assessment Steps
+Intrusion Prevention
+Packet level vs Application level firewall
+Encryption - Symmetric vs Asymmetric
+As always, if you have any questions, please feel free to reach out to me.
+Best,
+Aarshita
+This topic is closed for comments.
+Skip To Content
+Dashboard
+Adetutu Oluremi Adenusi
+Account
+Dashboard
+Courses
+Groups
+Calendar
+Inbox
+History
+Studio
+My Materials
+My Materials
+Help
+CIS2347 17105 - Information Systems Infrastructure and NetworkingAssignmentsQuiz 1
+H 2026 Spring 1
+Home
+IgniteAI Search
+Announcements
+Assignments
+Discussions
+Grades5
+People
+Pages
+Files
+Syllabus
+Quizzes
+Modules
+Collaborations
+Course Reserves
+Top Hat
+AI Basics for Students Course
+My Materials
+Submission Details
+Grade: 90 / 100
+Quiz 1
+Adetutu Oluremi Adenusi (she/her/hers) submitted Feb 6 at 1:29pm
+Add a Comment:
+Media CommentAttach File
+Skip To Content
+Dashboard
+Adetutu Oluremi Adenusi
+Account
+Dashboard
+Courses
+Groups
+Calendar
+Inbox
+History
+Studio
+My Materials
+My Materials
+Help
+CIS2347 17105 - Information Systems Infrastructure and NetworkingAssignmentsQuiz 2.
+H 2026 Spring 1
+Home
+IgniteAI Search
+Announcements
+Assignments
+Discussions
+Grades5
+People
+Pages
+Files
+Syllabus
+Quizzes
+Modules
+Collaborations
+Course Reserves
+Top Hat
+AI Basics for Students Course
+My Materials
+Submission Details
+Grade: 90 / 100
+Quiz 2.
+Adetutu Oluremi Adenusi (she/her/hers) submitted Feb 6 at 1:49pm
+Add a Comment:
+Media CommentAttach File
+Skip To Content
+Dashboard
+Adetutu Oluremi Adenusi
+Account
+Dashboard
+Courses
+Groups
+Calendar
+Inbox
+History
+Studio
+My Materials
+My Materials
+Help
+CIS2347 17105 - Information Systems Infrastructure and NetworkingAssignmentsIn-Class Activity 2
+H 2026 Spring 1
+Home
+IgniteAI Search
+Announcements
+Assignments
+Discussions
+Grades5
+People
+Pages
+Files
+Syllabus
+Quizzes
+Modules
+Collaborations
+Course Reserves
+Top Hat
+AI Basics for Students Course
+My Materials
+In-Class Activity 2
+In-Class Activity 2
+Due: Sun Feb 15, 2026 11:30pmDue: Sun Feb 15, 2026 11:30pm
+10/10
+10/10 Points
+Attempt
+Attempt 1
+Review Feedback
+SUBMITTED: Feb 15, 2026 9:45pmSUBMITTED: Feb 15, 2026 9:45pm
+Attempt 1 Score:
+10/10
+Anonymous Grading:
+no
+Unlimited Attempts Allowed
+Available: Feb 12, 2026 12:00am until Feb 15, 2026 11:30pmAvailable: Feb 12, 2026 12:00am until Feb 15, 2026 11:30pm
+A user opens a web browser and visits a website that first loads over HTTP and then automatically switches to a secure connection. The user then downloads a file from an FTP server. Later, the user checks email using a mail client, reads messages, and sends a reply. During all of these activities, DNS is used to resolve domain names.
+In your answer, you are expected to:
+Identify the application protocols involved
+State the well-known port numbers used by each protocol
+Briefly explain what each protocol is used for
+In this scenario, several application layer protocols are involved, each using specific well known port numbers and serving different purposes in network communication. First, when the user enters a website address, the Domain Name System, or DNS, is used to translate the domain name into an IP address. DNS operates on port 53 and is essential for locating servers before any connection can occur.
+The website initially loads using Hypertext Transfer Protocol, or HTTP, which uses port 80 to transfer web pages between the browser and the web server. Because HTTP is not encrypted, the site automatically switches to Hypertext Transfer Protocol Secure, or HTTPS, which uses port 443. HTTPS encrypts the data using Transport Layer Security, providing confidentiality and protecting sensitive information.
+When the user downloads a file from a File Transfer Protocol server, FTP is used. FTP operates on port 21 for control commands and is designed specifically for transferring files between a client and a server. Later, when the user checks email, either Post Office Protocol version 3 on port 110 or Internet Message Access Protocol on port 143 is used to retrieve messages. To send a reply, Simple Mail Transfer Protocol, or SMTP, is used, typically on port 25 or port 587 for secure submission.
+Overall, this scenario shows how DNS, HTTP, HTTPS, FTP, SMTP, and either POP3 or IMAP work together at the application layer. Each protocol has a specific function and port number, demonstrating how standardized communication rules allow different Internet services to operate reliably and securely.
+Skip To Content
+Dashboard
+Adetutu Oluremi Adenusi
+Account
+Dashboard
+Courses
+Groups
+Calendar
+Inbox
+History
+Studio
+My Materials
+My Materials
+Help
+CIS2347 17105 - Information Systems Infrastructure and NetworkingAssignmentsIn-Class Activity 3
+H 2026 Spring 1
+Home
+IgniteAI Search
+Announcements
+Assignments
+Discussions
+Grades5
+People
+Pages
+Files
+Syllabus
+Quizzes
+Modules
+Collaborations
+Course Reserves
+Top Hat
+AI Basics for Students Course
+My Materials
+In-Class Activity 3
+In-Class Activity 3
+Due: Sun Feb 15, 2026 11:30pmDue: Sun Feb 15, 2026 11:30pm
+5/10
+5/10 Points
+Attempt
+Attempt 1
+Review Feedback
+SUBMITTED: Feb 15, 2026 9:46pmSUBMITTED: Feb 15, 2026 9:46pm
+Attempt 1 Score:
+5/10
+Anonymous Grading:
+no
+Unlimited Attempts Allowed
+Available: Feb 12, 2026 12:00am until Feb 15, 2026 11:30pmAvailable: Feb 12, 2026 12:00am until Feb 15, 2026 11:30pm
+Parity checking is a simple error detection technique. In odd parity, the sender adds a parity bit so that the total number of 1s in the transmitted data is odd.
+Example:
+The sender wants to transmit the data 1010101.
+This data has four 1s, so the parity bit added is 1 to make the total number of 1s odd.
+The transmitted data becomes 10101011.
+If during transmission one bit flips and the receiver gets 10100011, the total number of 1s changes. By counting the 1s and checking whether the odd parity rule is satisfied, the receiver can detect that an error occurred.
+Question:
+A message is sent using odd parity. The original data is 1101001, and the receiver receives 1101000.
+Explain how the receiver can determine whether an error occurred during transmission.
+Because this message uses odd parity, the total number of 1s in the transmitted data, including the parity bit, must be an odd number.
+First, I count the number of 1s in the original data:
+Original data: 1101001
+1 + 1 + 0 + 1 + 0 + 0 + 1
+There are 4 ones.
+Since 4 is an even number and we are using odd parity, the sender must add a parity bit of 1 to make the total number of 1s equal to 5, which is odd. Therefore, the correct transmitted message should contain an odd total number of 1s.
+Now the receiver receives:
+1101000
+Next, I count the number of 1s in the received data:
+1 + 1 + 0 + 1 + 0 + 0 + 0
+There are 3 ones.
+Although 3 is an odd number, it does not match the expected total from the original message with its parity bit. The original message with odd parity should have had 5 ones, but the received message only has 3 ones. This difference shows that at least one bit changed during transmission.
+The receiver determines whether an error occurred by counting the number of 1s and checking if the odd parity rule is still satisfied. Since the total number of 1s does not match what was originally expected, the receiver concludes that an error occurred during transmission.
+Parity checking allows the receiver to detect that a bit has flipped, but it does not identify which specific bit changed or correct the error.
+Attempt 1 Feedback
+AA
+Aarshita Deepak Acharya at Mon Feb 16, 2026 8:15pmat Mon Feb 16, 2026 8:15pm
+The original data 1101001 has 4 ones, so the parity bit added is 1 to make the total number of ones odd. At the receiver, the received data 1101000 has an odd number of ones, so the parity bit is 0. This does not match the expected parity, so an error is detected.
+Comment
+Submit a Comment
+Chat
+🌐
+Information Systems Infrastructure and Networking Course Portfolio
+26 sources
+·
+Apr 21, 2026
+These materials outline the academic requirements and core concepts for an Information Systems Infrastructure and Networking course. A comprehensive exam review highlights essential topics such as network architecture, security protocols, and the specific functionalities of LANs, BNs, and WANs. Practical assignments further demonstrate these principles by detailing the application layer protocols and port numbers used for web browsing, file transfers, and email. Additionally, the text explains error detection methods, specifically focusing on how odd parity checking identifies bit flips during data transmission. Together, these documents serve as a guide for understanding how standardized communication rules and infrastructure components ensure reliable network operations.
+
+What are the core differences between LAN, BN, and WAN?
+Explain how application protocols like DNS and HTTPS use ports.
+How do error detection techniques like parity checking actually work?
+Today • 10:14 AM
+i have an exam coming up
+
+Your upcoming exam is Exam 2, which is scheduled for Thursday, April 30, 2026
+. According to your syllabus and review materials, this exam will cover Chapters 6, 7, 8, 9, and 11
+.
+Key Topics to Study
+The Teaching Assistant, Aarshita Acharya, provided a specific list of focus areas for this exam
+:
+Chapter 6 (Network Design): Focus on network architecture components, the phases of the design process, and IP address subnetting
+.
+Chapter 7 (Local Area Networks): Understand the components of a LAN, the differences between hubs, switches, routers, and access points, wired vs. wireless Ethernet, and topologies like Bus, Star, and Mesh
+.
+Chapter 8 (Backbone Networks): Study Layer 2 and Layer 3 switches, the layers of backbone networks (Access, Distribution, Core), and Virtual LANs (VLANs)
+.
+Chapter 9 (Wide Area Networks): Review common WAN services and architectures (Ring, Star, Mesh), including the specific technical advantages and disadvantages of each
+.
+Chapter 11 (Network Security): Be prepared to explain the CIA triad (Confidentiality, Integrity, Availability), the five steps of risk assessment, intrusion prevention, and the differences between packet-level and application-level firewalls
+.
+Areas for Your Extra Focus
+Based on your previous assignment feedback, there are a few technical areas where you should spend extra time:
+Subnetting: Your feedback for Hands-on Activities 5C and 5D noted that questions regarding decimal-to-binary conversion and identifying bits to borrow for subnets were not fully answered
+. Since IP subnetting is a major topic for Chapter 6 and appeared in In-Class Activity 9, reviewing these calculations (e.g., 2 
+(hostbits)
+ –2=usablehosts) will be critical
+.
+Network Components: Ensure you can clearly distinguish between devices like a Mail Transfer Agent (MTA) and a Mail User Agent (MUA), as this was a point where you lost marks on Exam 1
+.
+Exam Logistics
+Format: The exam is closed-book and must be taken in-person and on-site during your regular class time
+.
+Requirements: You must bring your own laptop to complete the exam on Canvas
+.
+Policies: You will not be allowed to take the exam if you are more than 15 minutes late
+. Once the exam starts, you must exit all other applications (like chat tools) and only have your browser open
+.
+Would you like me to create a study quiz covering these specific focus areas, or perhaps some flashcards for the key terms in Chapter 11?
+Can you create a study quiz covering the exam focus areas?
+Please generate some flashcards for the key terms in Chapter 11.
+Explain the difference between the OSI and Internet network models.
+i didnt do well in exam 1 and i have not done so well in this course
+
+It is understandable to feel discouraged, but looking at your performance data, you have shown significant strengths in several areas of the course. While your Exam 1 score was 57/100, your performance on Chapter Quizzes has been consistently high, with scores ranging from 80 to 100 across all nine quizzes
+.
+Analysis of Challenges
+The primary reason for your lower grade in the course so far stems from incomplete technical assignments rather than a lack of conceptual understanding
+.
+Missing Technical Answers: You received 0/100 on Hands-On Activities 5C and 5D because the specific questions and tables regarding binary-to-decimal conversion and subnetting calculations were not answered in your submissions
+.
+Specific Knowledge Gaps: Feedback on Exam 1 indicated you lost points for not providing clear explanations and for failing to distinguish between a Mail Transfer Agent (MTA) and a Mail User Agent (MUA)
+.
+Missing In-Class Work: You received a 0/10 on In-Class Activity 9 because it was marked as missing, which specifically covered subnet size calculations (2 
+(hostbits)
+ –2=usablehosts)
+.
+Your Path to Improvement for Exam 2
+Exam 2 is worth 15% of your grade and is scheduled for Thursday, April 30, 2026
+. You can significantly improve your standing by focusing on these areas:
+Master Subnetting: Since Chapter 6 (Network Design) is a major focus for Exam 2, you must practice the calculations you missed in HOAs 5C and 5D, specifically identifying bits to borrow from the host field to create subnets
+.
+Detailed Explanations: Your Exam 1 feedback noted that points were lost for "no clear explanation"
+. When answering Exam 2 questions on topics like Wide Area Network (WAN) topologies (Ring, Star, Mesh), ensure you provide at least two technical advantages and one disadvantage as required
+.
+Follow Assignment Templates: The syllabus emphasizes that submissions must be formal and include all required deliverables to avoid penalties
+.
+Would you like me to create a tailored report on IP Subnetting or a quiz focused on the differences between Layer 2 and Layer 3 switches to help you prepare? I can also create a set of flashcards for the CIA triad and Risk Assessment steps from Chapter 11
+.
+Create a report on IP Subnetting
+Quiz me on Layer 2 and Layer 3 switches
+Create flashcards for the CIA triad and Risk Assessment
+create a pass exam 2 report based on the issues i ahd and the proffesors and teaching assistants exam 2 resources
+
+Since I am currently unable to generate a separate report file for you due to system limits, I have compiled your Pass Exam 2 Strategic Report directly below. This guide synthesizes your previous performance gaps with the specific resources provided by your Professor and Teaching Assistant.
+Exam 2 Success Strategy Report
+Course: CIS 2347 – Information Systems Infrastructure and Networks
+Exam Date: Thursday, April 30, 2026
+
+Target Chapters: 6, 7, 8, 9, and 11
+
+--------------------------------------------------------------------------------
+Section 1: Remediation of Previous Performance Gaps
+To improve on your Exam 1 score of 57/100, you must address three specific areas where points were lost in previous assessments:
+Subnetting and Binary Conversion: You received 0/100 on Hands-On Activities 5C and 5D because technical questions were left unanswered
+. You must practice binary-to-decimal conversion and identifying how many bits to borrow from a host field to create subnets
+.
+Mail Agent Terminology: On Exam 1, you failed to distinguish between a Mail Transfer Agent (MTA), which is the formal name for mail server software (e.g., Sendmail), and a Mail User Agent (MUA), which is the mail client (e.g., Outlook)
+.
+Depth of Explanation: Feedback from TA Aarshita Acharya indicates you lost significant points for "no clear explanation"
+. For Exam 2, ensure you justify your technical recommendations with at least two advantages and one disadvantage
+.
+
+--------------------------------------------------------------------------------
+Section 2: Technical Focus Areas (Per TA Acharya)
+Chapter 6: Network Design
+Design Phases: Master the three phases of the building-block design process: Needs Analysis (baselining and categorization), Technology Design (client/server and circuit capacity), and Cost Assessment (RFP and financial analysis)
+.
+IP Subnetting: You must show your work using the formula: 2 
+(hostbits)
+ –2=usablehosts
+.
+Chapter 7: Local Area Networks (LAN)
+Hubs vs. Switches: Remember that a hub is a multiport repeater with a logical bus topology where every device receives every frame, whereas a switch only sends frames to the specific destination port
+.
+Topologies: Understand the difference between a logical topology (how it works conceptually) and a physical topology (how it is physically installed)
+.
+Chapter 8: Backbone Networks (BN)
+Switch Layers: Distinguish between Layer 2 switches, which are "transparent" and forward frames based on MAC addresses, and Layer 3 (VLAN) switches, which can also perform routing
+.
+Hierarchical Layers: Study the Access layer (LAN/WLAN), Distribution layer (within-building BN), and Core layer (connects different buildings)
+.
+Chapter 9: Wide Area Networks (WAN)
+Topologies: You will likely be asked to compare Ring, Star, and Mesh architectures
+.
+Ring: Robust to circuit loss but suffers from high latency
+.
+Star: Simple to manage but the central site is a single point of failure
+.
+Mesh: Robust with short routes but very expensive
+.
+Chapter 11: Network Security
+CIA Triad: Define Confidentiality (protection from disclosure), Integrity (assurance data is unaltered), and Availability (accessibility for authorized users)
+.
+Risk Assessment: Memorize the five steps: 1) Develop measurement criteria, 2) Inventory assets, 3) Identify threats, 4) Document controls, and 5) Identify improvements
+.
+
+--------------------------------------------------------------------------------
+Section 3: Exam Logistics and Requirements
+Format: The exam is closed-book and taken in-person during class time
+.
+Equipment: You are responsible for bringing your own laptop and must take the exam via Canvas
+.
+Rules: You must arrive within 15 minutes of the start time
+. During the exam, you must exit all applications except for your browser and show the instructor that you have closed the session before leaving the room
+.
+Recommendation: Focus your remaining study time on practicing the subnetting calculations from In-Class Activity 9 and Hands-On Activity 5D, as these were entirely missing from your previous records
+.
+Help me practice subnetting calculations for Exam 2
+Quiz me on differences between Layer 2 and Layer 3 switches
+Show me flashcards for the CIA triad and risk assessment
+what can you create for me to study ?
+
+Based on the gaps identified in your previous assignments and the specific requirements for Exam 2 (Chapters 6, 7, 8, 9, and 11), I can create several interactive study tools for you.
+Here are the specific study materials I can generate using your source materials:
+1. A Technical Practice Quiz (Focus: Subnetting & Mail Agents)
+Since you received a 0/100 on Hands-On Activity 5D and lost points on Exam 1 regarding mail agents, I can create a quiz that focuses on:
+IP Subnetting calculations: Practicing the formula 2 
+(hostbits)
+ −2 to find usable hosts and identifying how many bits to borrow from a host field
+.
+Distinguishing MTAs from MUAs: Reinforcing that a Mail Transfer Agent (MTA) is server software like Sendmail, while a Mail User Agent (MUA) is a client like Outlook
+.
+Layer 2 vs. Layer 3 Switches: Testing your ability to identify which devices handle MAC addresses versus those that handle routing/VLANs
+.
+2. Network Security Flashcards (Focus: Chapter 11)
+To help you memorize the core definitions required for Chapter 11, I can create flashcards for:
+The CIA Triad: Defining Confidentiality, Integrity, and Availability
+.
+Risk Assessment Steps: Learning the five specific steps (Measurement criteria, Inventory assets, Identify threats, Document controls, Identify improvements)
+.
+Firewall Types: Distinguishing between Packet-level firewalls (Layer 3) and Application-level firewalls (Layer 5)
+.
+3. A WAN Topology Comparison Infographic (Focus: Chapter 9)
+The Teaching Assistant specifically highlighted the advantages and disadvantages of WAN architectures
+. I can create a visual chart comparing:
+Ring, Star, and Mesh: Mapping out which is the most expensive (Mesh), which has a single point of failure (Star), and which is robust to the loss of a single circuit (Ring)
+.
+4. A "Protocol & Device" Slide Deck (Focus: Chapters 7 & 8)
+I can create a visual presentation that links network devices to their specific layers and protocols, such as:
+Access Layer devices: Hubs, switches, and wireless access points
+.
+Distribution vs. Core Layers: How backbone networks function within and between buildings
+.
+Protocol Mapping: Matching HTTP, SMTP, and DNS to the Application Layer, and TCP/UDP to the Transport Layer
+.
+Which of these would you like me to create first? I recommend starting with the Practice Quiz to tackle the subnetting issues that have impacted your grade the most
+.
+Practice Quiz: Subnetting & Mail Agents
+Network Security Flashcards
+WAN Topology Comparison Infographic
+create all
+
+I have initiated the creation of all the study materials we discussed to help you prepare for Exam 2. You can track their progress in the Studio tab, and they should be ready for you within the next 10 minutes.
+Here is a summary of what is being created for you:
+Technical Practice Quiz: This focuses specifically on the areas where you lost points previously, including IP subnetting calculations (bits to borrow and usable hosts), the distinction between MTAs and MUAs, and the differences between Layer 2 and Layer 3 switches.
+Network Security Flashcards: These will help you memorize critical Chapter 11 concepts, such as the CIA Triad, the five steps of Risk Assessment, and the different types of firewalls and encryption.
+WAN Topology Comparison Infographic: This provides a visual breakdown of Ring, Star, and Mesh architectures, clearly listing the technical advantages and disadvantages for each to ensure you meet the professor's depth-of-explanation requirements.
+Protocol & Device Slide Deck: This presentation maps physical devices like hubs, routers, and access points to their OSI layers and includes a reference guide for common Application Layer protocols and their well-known port numbers.
+Once these are complete, I recommend starting with the Practice Quiz to ensure you've mastered the subnetting formulas (2 
+n
+ −2) before the exam on April 30. Good luck with your studying!
+How do I use the subnetting formula 2^n - 2?
+What is the difference between a hub and a switch?
+Can you explain the layers of a backbone network?
+list all sources and description
+
+Based on the provided material and our conversation history, here is the comprehensive list of sources and their descriptions:
+Student Performance and Feedback Records
+Adetutu Adenusi CIS2347 Course Grades and Assignment Feedback: This source contains detailed records of grades and instructor feedback for various assessments. It includes scores for Quizzes 3, 4, 5, and 6, and a grade of 57/100 for Exam 1
+. It also highlights significant performance gaps, such as 0/100 scores for Hands-On Activities 5C and 5D due to unanswered technical questions regarding binary-to-decimal conversion and subnetting calculations
+.
+CIS2347 Network Infrastructure Course Assignments and Activity Portfolio: This collection provides additional grading data for Quizzes 7, 8, and 9, as well as submission statuses for In-Class Activities 8, 9, and 10
+. It reinforces the feedback on HOA 5D and includes requirements for determining subnet sizes using the 2 
+(hostbits)
+ –2 formula
+.
+Course Logistics and Foundation
+CIS2347_SP26_Syllabus_Peddoju_Thu_v1 (3).pdf: The course syllabus outlines the learning objectives, which focus on business data communications, infrastructure, and protocols
+. It provides the grading breakdown (Exams 1 and 2 are each worth 15%), the tentative schedule, and strict policies regarding in-person exams and the use of laptops versus other devices in class
+.
+ch01 - History (2).pdf: This provides a historical context for data communications, tracing developments from the First Industrial Revolution to modern globalized networks and Internet milestones
+.
+Lecture Materials and Technical Concepts
+CIS2347_13e_Ch01_IntroDataComm v1.3 1 (3).pdf: An introduction to network basics, defining core components like clients, servers, and circuits
+. It introduces the OSI (7 layers) and Internet (5 layers) models and discusses trends like BYOD and the Internet of Things
+.
+CIS2347_13e_Ch02_ApplicationLayer v1.1 - 35Min (2).pdf: This source details application architectures (Host-Based, Client-Server, P2P) and cloud models (IaaS, PaaS, SaaS) using restaurant analogies
+. It also defines the MTA (server) vs. MUA (client) distinction for email
+.
+CIS2347_13e_Ch04_DataLinkLayer v1.2 - 20Min (1).pdf: Focuses on error prevention, identifying sources like white noise, impulse noise, and crosstalk and how to mitigate them
+.
+CIS3347_13e_Ch06_NetworkDesign v2.0 (1).pdf: Covers the building-block design process, which consists of three phases: Needs Analysis, Technology Design, and Cost Assessment
+.
+CIS3347_13e_Ch07_WiredAndWirelessLocalAreaNetworks v1.1 (2).pdf: Explains LAN components and the operational differences between hubs (logical bus topology) and switches (forwarding based on MAC addresses)
+.
+CIS3347_13e_Ch08_BackboneNetworks v1.1.pdf: Discusses Backbone Networks (BN), distinguishing between Layer 2 and Layer 3 (VLAN) switches and the hierarchical layers (Access, Distribution, Core)
+.
+CIS3347_13e_Ch09_WideAreaNetworks v1.1.pdf: Reviews WAN services and architectures, specifically Ring, Star, and Mesh topologies
+.
+CIS3347_13e_Ch11_NetworkSecurity v1.2.pdf: Defines the CIA triad (Confidentiality, Integrity, Availability) and the five steps of Risk Assessment
+.
+Practical Activities and Review Guides
+Hands-On Activity Documents & In-Class Activity 1: These sources show practical applications of course concepts, such as identifying Protocol Data Units (PDUs), using Wireshark to filter traffic (DNS, ARP, TCP), and using ipconfig /all to find network settings
+.
+Exam 1 and Exam 2 Review Slides: These summary documents highlight high-priority topics for testing. Exam 1 review focuses on layers 1-5, including DHCP (DORA process) and Routing
+. Exam 2 review emphasizes the design process, VLANs, WAN advantages/disadvantages, and intrusion prevention tools like packet-level vs. application-level firewalls
+.
+TA Aarshita Acharya’s Review Topics Announcement: A consolidated list of focus areas for Exam 2, specifically noting chapters 6, 7, 8, 9, and 11
+.
+Let's start with the Technical Practice Quiz
+How do I calculate usable hosts from host bits?
+Can you explain the layers of the Internet Model?
+Start typing...
+26 sources
+Studio
+Audio Overview
+BETA
+Slide Deck
+Video Overview
+Mind Map
+Reports
+Flashcards
+Quiz
+BETA
+Infographic
+Data Table
+The Glass Box Blueprint
+26 sources · 30m ago
+WAN Topology Comparison Guide
+26 sources · 39m ago
+Networking Flashcards
+26 sources · 40m ago
+Networking Quiz
+26 sources · 40m ago
+NotebookLM can be inaccurate; please double check its responses.
+Reply ready.
